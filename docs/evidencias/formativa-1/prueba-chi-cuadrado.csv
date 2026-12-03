@@ -1,0 +1,2 @@
+n,chi_cuadrado,grados_libertad,p_para_informe,frecuencia_esperada_minima,V_de_Cramer,decision
+149731,8712.593637663016,1,< 0.001,1564.5439287789436,0.24122252925022328,Rechazar H0

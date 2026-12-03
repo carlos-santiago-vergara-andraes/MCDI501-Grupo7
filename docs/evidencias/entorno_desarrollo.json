@@ -1,0 +1,119 @@
+{
+  "curso": "MCDI501",
+  "asignatura": "Estadística computacional para la toma de decisiones",
+  "evaluacion": "Formativa 1",
+  "integrante": "Carlos Vergara Andraes",
+  "grupo": 7,
+  "origen_evidencia": [
+    "Salidas de PowerShell de la configuración y comprobación del entorno",
+    "Salidas guardadas del notebook ejecutado en MCDI501-Grupo7",
+    "Archivos incluidos en la copia del proyecto revisada"
+  ],
+  "alcance": "Registro de la configuración y las comprobaciones documentadas del entorno local de Windows.",
+  "fecha_revision": "2026-12-03",
+  "fecha_ejecucion": null,
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "carpeta_proyecto": "C:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7",
+  "python": {
+    "version": "3.13.17",
+    "arquitectura": "64 bits",
+    "entorno_virtual": ".venv",
+    "interprete": "c:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7\\.venv\\Scripts\\python.exe",
+    "pip": "26.2.2"
+  },
+  "herramientas": {
+    "git": "2.34.1.windows.1",
+    "vscode": {
+      "version": "1.148.0",
+      "commit": "661626d0e72f97806550790a98fb87116c9db825",
+      "arquitectura": "x64"
+    }
+  },
+  "dependencias_directas_reportadas": {
+    "ipykernel": "7.4.0",
+    "jupyterlab": "4.6.6",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  },
+  "pip_check": {
+    "salida": "No broken requirements found.",
+    "estado": "satisfactorio según salida de PowerShell del entorno de MCDI501-Grupo7",
+    "codigo_salida": null
+  },
+  "notebook": {
+    "ruta": "03-evaluaciones/formativa-1-eda-inferencia/01-exploracion-inicial.ipynb",
+    "kernel_verificado": true,
+    "evidencia_kernel": "sys.executable y versiones registrados en la primera celda",
+    "celdas_codigo": 15,
+    "contadores_ejecucion": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "ejecucion_completa": true,
+    "errores_guardados": 0,
+    "bibliotecas_analisis_importadas": [
+      "pandas",
+      "numpy",
+      "scipy",
+      "matplotlib",
+      "seaborn"
+    ]
+  },
+  "inventario_dependencias": {
+    "archivo_directas": "requirements.txt",
+    "cantidad_directas": 7,
+    "archivo_inventario": "requirements.lock.txt",
+    "inventario_generado": true,
+    "cantidad_paquetes_inventario": 101,
+    "versiones_directas_coincidentes": true
+  },
+  "dataset": {
+    "archivo": "data/raw/cs-training.csv",
+    "tamano_bytes": 8120666,
+    "sha256": "3a487359db1e751bee0a7a163768e62af189a5d5c978166ad3598dbf18e25c0c",
+    "integridad_verificada": true,
+    "evidencia_integridad": "Huella calculada sobre el CSV incluido en la copia del proyecto revisada",
+    "filas": 150000,
+    "variables": 11,
+    "primera_columna_utilizada_como_indice": true
+  },
+  "git": {
+    "alcance": "Metadatos .git incluidos en la copia del proyecto revisada",
+    "rama": "main",
+    "commit_reportado": null,
+    "mensaje": null,
+    "estado": "Repositorio inicializado sin commits en la copia revisada",
+    "remotos": []
+  },
+  "referencia_material_docente": {
+    "repositorio": "https://github.com/jpmaidana/MCDI501-202683",
+    "commit": "6f05fbc75c99e8aeac42689245731a6d3bea7b22",
+    "alcance": "Identifica la fuente docente; no es un commit del repositorio MCDI501-Grupo7"
+  },
+  "observaciones": [
+    "La fecha y hora exactas de ejecución no están registradas en los metadatos del notebook; fecha_ejecucion se mantiene nula.",
+    "El código de salida de pip check no se conservó en la evidencia de consola; se mantiene nulo.",
+    "La integridad del CSV se comprobó como parte de la revisión de la copia del proyecto, no mediante una celda adicional del notebook.",
+    "El estado de Git corresponde a la copia revisada; no es una consulta en vivo de la carpeta local."
+  ],
+  "verificaciones_no_documentadas": [
+    "Versiones de las extensiones de VS Code",
+    "Reproducción independiente desde un clon limpio"
+  ]
+}
