@@ -95,4 +95,4 @@ Cada notebook conserva las exportaciones en las carpetas de su evaluación. La c
 
 ## Integración de las evaluaciones
 
-Se abrirá un Pull Request desde `entrega-s1` hacia `main` para consolidar la Formativa 1 (F1) y la Sumativa 1 (S1), incluyendo notebooks, informes, evidencias estadísticas, figuras y documentación.
+La Formativa 1 (F1) y la Sumativa 1 (S1) quedaron consolidadas en `main` mediante un Pull Request desde `entrega-s1`, incluyendo notebooks, informes, evidencias estadísticas, figuras y documentación.
