@@ -92,5 +92,3 @@ El entorno registrado utiliza Windows, Python 3.13.17 y VS Code con las extensio
 5. Reiniciar el kernel, ejecutar **Run All** y guardar las salidas.
 
 Cada notebook conserva las exportaciones en las carpetas de su evaluación. La carpeta `.venv` y los archivos temporales se excluyen mediante `.gitignore`.
-
-Una reproducción independiente desde un clon limpio no está documentada.
