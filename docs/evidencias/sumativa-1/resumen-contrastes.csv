@@ -1,0 +1,3 @@
+prueba,p_para_informe,p_holm_para_informe,rechazar_H0_con_Holm,tamano_efecto,valor_efecto
+Chi-cuadrado: atrasos y morosidad,< 0.001,< 0.001,True,V de Cramér,0.24122252925022328
+Welch: edad según morosidad,< 0.001,< 0.001,True,d de Cohen,-0.46516159882319646

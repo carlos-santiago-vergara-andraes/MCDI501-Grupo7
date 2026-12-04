@@ -1,0 +1,2 @@
+n_con_morosidad,n_sin_morosidad,media_con_morosidad,media_sin_morosidad,diferencia_medias_con_menos_sin,ic95_diferencia_inferior,ic95_diferencia_superior,t_welch,grados_libertad,p_valor_maquina,p_para_informe,d_cohen,alfa,decision
+10026,139973,45.92659086375424,52.751752123623845,-6.825161259869603,-7.089620768926898,-6.560701750812307,-50.587785393976226,11989.013919661329,0.0,< 0.001,-0.46516159882319646,0.05,Rechazar H0

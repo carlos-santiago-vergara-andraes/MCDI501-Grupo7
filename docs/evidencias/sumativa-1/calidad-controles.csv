@@ -1,0 +1,6 @@
+control,cantidad
+Filas duplicadas según las 11 variables,609
+Registros con edad menor o igual a cero,1
+NumberOfTime30-59DaysPastDueNotWorse: códigos 96 o 98,269
+NumberOfTime60-89DaysPastDueNotWorse: códigos 96 o 98,269
+NumberOfTimes90DaysLate: códigos 96 o 98,269

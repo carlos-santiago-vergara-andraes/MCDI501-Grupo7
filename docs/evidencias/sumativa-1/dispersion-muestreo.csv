@@ -1,0 +1,4 @@
+variable_x,variable_y,n_disponibles,n_grafico,semilla
+RevolvingUtilizationOfUnsecuredLines,DebtRatio,150000,10000,42
+RevolvingUtilizationOfUnsecuredLines,MonthlyIncome,120269,10000,42
+DebtRatio,MonthlyIncome,120269,10000,42
