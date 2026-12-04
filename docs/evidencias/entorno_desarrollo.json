@@ -1,16 +1,16 @@
 {
   "curso": "MCDI501",
   "asignatura": "Estadística computacional para la toma de decisiones",
-  "evaluacion": "Formativa 1",
+  "evaluacion": "Formativa 1 y Sumativa 1",
   "integrante": "Carlos Vergara Andraes",
   "grupo": 7,
   "origen_evidencia": [
-    "Salidas de PowerShell de la configuración y comprobación del entorno",
-    "Salidas guardadas del notebook ejecutado en MCDI501-Grupo7",
-    "Archivos incluidos en la copia del proyecto revisada"
+    "Registro de configuración y comprobaciones de PowerShell aportado por el integrante",
+    "Salidas guardadas de los notebooks actualizados de F1 y S1 con Online Shoppers",
+    "Archivos requirements.txt y requirements.lock.txt del proyecto"
   ],
-  "alcance": "Registro de la configuración y las comprobaciones documentadas del entorno local de Windows.",
-  "fecha_revision": "2026-12-03",
+  "alcance": "Configuración del entorno de Windows y ejecución local de F1 y S1 con el dataset autorizado Online Shoppers.",
+  "fecha_revision": "2026-12-04",
   "fecha_ejecucion": null,
   "sistema": "Windows-11-10.0.26300-SP0",
   "carpeta_proyecto": "C:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7",
@@ -41,39 +41,105 @@
   "pip_check": {
     "salida": "No broken requirements found.",
     "estado": "satisfactorio según salida de PowerShell del entorno de MCDI501-Grupo7",
-    "codigo_salida": null
+    "codigo_salida": null,
+    "origen": "Comprobación de PowerShell conservada del registro de configuración aportado"
   },
-  "notebook": {
-    "ruta": "03-evaluaciones/formativa-1-eda-inferencia/01-exploracion-inicial.ipynb",
-    "kernel_verificado": true,
-    "evidencia_kernel": "sys.executable y versiones registrados en la primera celda",
-    "celdas_codigo": 15,
-    "contadores_ejecucion": [
-      1,
-      2,
-      3,
-      4,
-      5,
-      6,
-      7,
-      8,
-      9,
-      10,
-      11,
-      12,
-      13,
-      14,
-      15
-    ],
-    "ejecucion_completa": true,
-    "errores_guardados": 0,
-    "bibliotecas_analisis_importadas": [
-      "pandas",
-      "numpy",
-      "scipy",
-      "matplotlib",
-      "seaborn"
-    ]
+  "notebooks": {
+    "formativa_1": {
+      "evaluacion": "Formativa 1",
+      "ruta": "03-evaluaciones/formativa-1-eda-inferencia/01-exploracion-inicial.ipynb",
+      "kernel_verificado": true,
+      "evidencia_kernel": "sys.executable, Python y versiones de análisis en la primera celda ejecutada",
+      "interprete": "c:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7\\.venv\\Scripts\\python.exe",
+      "python": "3.13.17",
+      "celdas_codigo": 13,
+      "contadores_ejecucion": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "ejecucion_completa": true,
+      "errores_guardados": 0,
+      "bibliotecas_analisis_importadas": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "matplotlib"
+      ],
+      "versiones_verificadas_en_notebook": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2"
+      },
+      "exportaciones": {
+        "csv": 17,
+        "figuras_png": 4,
+        "registro": "docs/evidencias/formativa-1/ejecucion-f1.json"
+      },
+      "sha256_notebook_revisado": "4c54d7972436b951c9220adb156a81f5aee8a0cb3aa3243b4c0d1021c9adcbec"
+    },
+    "sumativa_1": {
+      "evaluacion": "Sumativa 1",
+      "ruta": "03-evaluaciones/sumativa-1-analisis-exploratorio-inferencial/01-analisis-exploratorio-inferencial.ipynb",
+      "kernel_verificado": true,
+      "evidencia_kernel": "sys.executable, Python y versiones de análisis en la primera celda ejecutada",
+      "interprete": "c:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7\\.venv\\Scripts\\python.exe",
+      "python": "3.13.17",
+      "celdas_codigo": 20,
+      "contadores_ejecucion": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20
+      ],
+      "ejecucion_completa": true,
+      "errores_guardados": 0,
+      "bibliotecas_analisis_importadas": [
+        "numpy",
+        "pandas",
+        "scipy",
+        "matplotlib"
+      ],
+      "versiones_verificadas_en_notebook": {
+        "numpy": "2.5.5",
+        "pandas": "3.1.2",
+        "scipy": "1.18.1",
+        "matplotlib": "3.11.2"
+      },
+      "exportaciones": {
+        "csv": 25,
+        "figuras_png": 7,
+        "registro": "docs/evidencias/sumativa-1/ejecucion-s1.json"
+      },
+      "sha256_notebook_revisado": "f68c17b1c3dbf64f92c1388be0a7fb9a1bc6a71c855f65f1540611b6b8d93cfe"
+    }
   },
   "inventario_dependencias": {
     "archivo_directas": "requirements.txt",
@@ -84,36 +150,64 @@
     "versiones_directas_coincidentes": true
   },
   "dataset": {
-    "archivo": "data/raw/cs-training.csv",
-    "tamano_bytes": 8120666,
-    "sha256": "3a487359db1e751bee0a7a163768e62af189a5d5c978166ad3598dbf18e25c0c",
+    "nombre": "Online Shoppers Purchasing Intention",
+    "numero_listado_autorizado": 5,
+    "fuente": "UCI Machine Learning Repository",
+    "doi": "10.24432/C5F88Q",
+    "archivo": "data/raw/online_shoppers_intention.csv",
+    "tamano_bytes": 1072063,
+    "sha256": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
     "integridad_verificada": true,
-    "evidencia_integridad": "Huella calculada sobre el CSV incluido en la copia del proyecto revisada",
-    "filas": 150000,
-    "variables": 11,
-    "primera_columna_utilizada_como_indice": true
+    "evidencia_integridad": "SHA-256 y validaciones de la segunda celda de código de ambos notebooks",
+    "filas": 12330,
+    "variables": 18,
+    "predictoras": 17,
+    "objetivo": "Revenue",
+    "primera_columna_utilizada_como_indice": false,
+    "compras": 1908,
+    "sin_compra": 10422,
+    "faltantes_originales": 0,
+    "copia_analitica": {
+      "archivo": "data/processed/online_shoppers_intention_mcar.csv",
+      "mecanismo": "MCAR por diseño",
+      "semilla": 42,
+      "porcentaje_por_variable": 10,
+      "faltantes_por_variable": {
+        "ProductRelated_Duration": 1233,
+        "BounceRates": 1233
+      },
+      "filas_con_algun_dato_perdido": 2356,
+      "celdas_ocultadas": 2466,
+      "archivo_valores_originales": "docs/evidencias/datos/valores-originales-mcar.csv",
+      "integridad_valores_y_posiciones_verificada_en_notebooks": true,
+      "registros_de_huellas_generados_en_el_entorno_local": [
+        "docs/evidencias/formativa-1/ejecucion-f1.json",
+        "docs/evidencias/sumativa-1/ejecucion-s1.json"
+      ],
+      "imputacion_aplicada": false
+    }
   },
   "git": {
-    "alcance": "Metadatos .git incluidos en la copia del proyecto revisada",
-    "rama": "main",
+    "alcance": "Repositorio y rama de revisión comunicados por el integrante en la conversación de trabajo",
+    "rama": "revision-f1-s1-online-shoppers",
     "commit_reportado": null,
-    "mensaje": null,
-    "estado": "Repositorio inicializado sin commits en la copia revisada",
-    "remotos": []
+    "estado": "Rama de revisión de F1 y S1 con Online Shoppers",
+    "remotos": [
+      {
+        "nombre": "origin",
+        "url": "https://github.com/carlos-santiago-vergara-andraes/MCDI501-Grupo7.git"
+      }
+    ]
   },
   "referencia_material_docente": {
     "repositorio": "https://github.com/jpmaidana/MCDI501-202683",
-    "commit": "6f05fbc75c99e8aeac42689245731a6d3bea7b22",
-    "alcance": "Identifica la fuente docente; no es un commit del repositorio MCDI501-Grupo7"
+    "apunte": "Maidana, J. P. (2026). Bases de datos disponibles para el proyecto del curso.",
+    "dataset_seleccionado": 5,
+    "pagina_dataset": 6
   },
   "observaciones": [
-    "La fecha y hora exactas de ejecución no están registradas en los metadatos del notebook; fecha_ejecucion se mantiene nula.",
-    "El código de salida de pip check no se conservó en la evidencia de consola; se mantiene nulo.",
-    "La integridad del CSV se comprobó como parte de la revisión de la copia del proyecto, no mediante una celda adicional del notebook.",
-    "El estado de Git corresponde a la copia revisada; no es una consulta en vivo de la carpeta local."
-  ],
-  "verificaciones_no_documentadas": [
-    "Versiones de las extensiones de VS Code",
-    "Reproducción independiente desde un clon limpio"
+    "Las versiones de NumPy, pandas, SciPy y Matplotlib se verifican en ambos notebooks ejecutados.",
+    "Las versiones de pip, Git, VS Code, ipykernel, JupyterLab y seaborn proceden del registro de configuración y los archivos de dependencias aportados.",
+    "Las huellas de la copia analítica se calculan en cada entorno y quedan guardadas en sus registros de ejecución."
   ]
 }

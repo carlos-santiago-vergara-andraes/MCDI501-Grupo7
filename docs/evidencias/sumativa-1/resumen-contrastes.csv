@@ -1,3 +1,3 @@
-prueba,p_para_informe,p_holm_para_informe,rechazar_H0_con_Holm,tamano_efecto,valor_efecto
-Chi-cuadrado: atrasos y morosidad,< 0.001,< 0.001,True,V de Cramér,0.24122252925022328
-Welch: edad según morosidad,< 0.001,< 0.001,True,d de Cohen,-0.46516159882319646
+prueba,p_valor,efecto,valor_efecto,p_ajustado_holm,decision_holm
+Chi-cuadrado: tipo de visitante y compra,4.269904152293867e-30,V de Cramér,0.10473460176130583,4.269904152293867e-30,Rechazar H0
+Welch: duración de productos según compra,1.256785121128963e-40,d de Cohen (con menos sin),0.4139561049672371,2.513570242257926e-40,Rechazar H0

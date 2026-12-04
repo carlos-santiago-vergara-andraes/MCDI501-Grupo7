@@ -1,0 +1,2 @@
+n_con_compra,n_sin_compra,media_con_compra,media_sin_compra,diferencia_con_menos_sin,error_estandar,t_welch,gl_welch,p_valor,ic95_inferior,ic95_superior,d_cohen,decision_sin_ajustar
+1710,9387,1859.4746593861753,1071.5013702821702,787.9732891040051,57.81089841695367,13.630185841791437,2137.04227553125,1.256785121128963e-40,674.601800277567,901.3447779304431,0.4139561049672371,Rechazar H0

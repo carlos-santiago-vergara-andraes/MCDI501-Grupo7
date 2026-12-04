@@ -1,0 +1,55 @@
+{
+  "evaluacion": "Formativa 1",
+  "dataset": "Online Shoppers Purchasing Intention",
+  "filas": 12330,
+  "columnas": 18,
+  "compras": 1908,
+  "proporcion_compra": 0.15474452554744525,
+  "faltantes_por_variable": {
+    "ProductRelated_Duration": 1233,
+    "BounceRates": 1233
+  },
+  "semilla_preparacion": 42,
+  "mecanismo": "MCAR por diseño, 10% por variable",
+  "chi2": 135.2519228192047,
+  "gl": 2,
+  "p_chi2": 4.269904152293867e-30,
+  "v_cramer": 0.10473460176130583,
+  "sha256_original": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "sha256_analitica": "271b8d84400b437add2fe5aefbddff62bc2d6af95a0bd7a19d4fd970eacfd291",
+  "python": "3.13.17",
+  "interprete": "c:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7\\.venv\\Scripts\\python.exe",
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "paquetes": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "fecha_ejecucion_utc": "2026-12-04T22:18:18.096703+00:00",
+  "csv_generados": [
+    "asociacion-visitante-compra.csv",
+    "calidad-controles.csv",
+    "calidad-faltantes.csv",
+    "comparacion-descriptiva-mcar.csv",
+    "correlaciones-n-pares.csv",
+    "correlaciones-pearson.csv",
+    "correlaciones-spearman.csv",
+    "descriptivos-analiticos.csv",
+    "descriptivos-originales.csv",
+    "diccionario-variables.csv",
+    "frecuencias-categoricas.csv",
+    "frecuencias-esperadas.csv",
+    "frecuencias-objetivo.csv",
+    "intervalos-confianza.csv",
+    "prueba-chi-cuadrado.csv",
+    "tabla-contingencia-visitante-compra.csv",
+    "tasas-visitante-intervalos.csv"
+  ],
+  "figuras_generadas": [
+    "compra-por-tipo-visitante.png",
+    "correlaciones-navegacion.png",
+    "distribucion-compra.png",
+    "distribuciones-predictoras.png"
+  ]
+}

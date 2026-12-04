@@ -1,0 +1,8 @@
+control,cantidad
+Filas,12330
+Columnas,18
+Filas coincidentes posteriores a la primera (18 variables originales),125
+Celdas numéricas negativas en el original,0
+"Celdas de tasas/índice fuera de [0, 1]",0
+Objetivos perdidos en copia analítica,0
+Filas con al menos un dato perdido en copia analítica,2356

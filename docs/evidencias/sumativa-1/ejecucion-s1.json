@@ -1,49 +1,88 @@
 {
   "evaluacion": "Sumativa 1",
-  "dataset_sha256": "3a487359db1e751bee0a7a163768e62af189a5d5c978166ad3598dbf18e25c0c",
+  "dataset": "Online Shoppers Purchasing Intention",
+  "filas": 12330,
+  "columnas": 18,
+  "compras": 1908,
+  "proporcion_compra": 0.15474452554744525,
+  "faltantes_por_variable": {
+    "ProductRelated_Duration": 1233,
+    "BounceRates": 1233
+  },
+  "semilla_preparacion": 42,
+  "mecanismo": "MCAR por diseño, 10% por variable",
+  "prueba_chi_cuadrado": {
+    "chi2": 135.2519228192047,
+    "gl": 2,
+    "p": 4.269904152293867e-30,
+    "v_cramer": 0.10473460176130583
+  },
+  "prueba_welch_duracion": {
+    "n_con_compra": 1710,
+    "n_sin_compra": 9387,
+    "media_con_compra": 1859.4746593861753,
+    "media_sin_compra": 1071.5013702821702,
+    "diferencia_con_menos_sin": 787.9732891040051,
+    "error_estandar": 57.81089841695367,
+    "t_welch": 13.630185841791437,
+    "gl_welch": 2137.04227553125,
+    "p_valor": 1.256785121128963e-40,
+    "ic95_inferior": 674.601800277567,
+    "ic95_superior": 901.3447779304431,
+    "d_cohen": 0.4139561049672371,
+    "decision_sin_ajustar": "Rechazar H0"
+  },
+  "ajuste_holm": {
+    "Chi-cuadrado: tipo de visitante y compra": 4.269904152293867e-30,
+    "Welch: duración de productos según compra": 2.513570242257926e-40
+  },
+  "sha256_original": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+  "sha256_analitica": "271b8d84400b437add2fe5aefbddff62bc2d6af95a0bd7a19d4fd970eacfd291",
+  "sha256_respaldo_mcar": "96c87b4e5c92f3799b25f257c8b36194ebaa34e52d74c7db484460621201f6b1",
   "python": "3.13.17",
   "interprete": "c:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7\\.venv\\Scripts\\python.exe",
-  "versiones": {
-    "ipykernel": "7.4.0",
-    "jupyterlab": "4.6.6",
+  "sistema": "Windows-11-10.0.26300-SP0",
+  "paquetes": {
     "numpy": "2.5.5",
     "pandas": "3.1.2",
     "scipy": "1.18.1",
-    "matplotlib": "3.11.2",
-    "seaborn": "0.13.2"
+    "matplotlib": "3.11.2"
   },
-  "filas_originales": 150000,
-  "filas_analiticas": 150000,
-  "semilla_graficos": 42,
-  "csv": [
-    "asociacion-atrasos-morosidad.csv",
+  "fecha_ejecucion_utc": "2026-12-04T22:53:05.655561+00:00",
+  "csv_generados": [
+    "asociacion-visitante-compra.csv",
     "boxplots-resumen.csv",
-    "calidad-comparacion-faltantes.csv",
     "calidad-controles.csv",
-    "calidad-faltantes-originales.csv",
+    "calidad-faltantes.csv",
+    "comparacion-descriptiva-mcar.csv",
     "correlaciones-n-pares.csv",
     "correlaciones-pearson.csv",
     "correlaciones-spearman.csv",
     "descriptivos-analiticos.csv",
     "descriptivos-originales.csv",
-    "diagnostico-edad-por-morosidad.csv",
+    "diagnostico-colas-duracion.csv",
+    "diagnostico-duracion-por-compra.csv",
     "diccionario-variables.csv",
     "dispersion-muestreo.csv",
+    "dispersion-puntos.csv",
+    "frecuencias-categoricas.csv",
     "frecuencias-esperadas.csv",
     "frecuencias-objetivo.csv",
     "intervalos-confianza.csv",
     "prueba-chi-cuadrado.csv",
-    "prueba-welch-edad.csv",
-    "recorte-visual-ingreso.csv",
+    "prueba-welch-duracion.csv",
     "resumen-contrastes.csv",
-    "sensibilidad-perfiles-coincidentes.csv"
+    "sensibilidad-perfiles-coincidentes.csv",
+    "tabla-contingencia-visitante-compra.csv",
+    "tasas-visitante-intervalos.csv"
   ],
-  "figuras": [
-    "boxplots-por-morosidad.png",
-    "correlaciones-continuas.png",
-    "dispersion-continuas.png",
-    "distribucion-morosidad.png",
+  "figuras_generadas": [
+    "boxplots-por-compra.png",
+    "compra-por-tipo-visitante.png",
+    "correlaciones-navegacion.png",
+    "dispersion-navegacion.png",
+    "distribucion-compra.png",
     "distribuciones-predictoras.png",
-    "probabilidad-normal-edad-por-grupo.png"
+    "probabilidad-normal-duracion-por-grupo.png"
   ]
 }
