@@ -92,3 +92,7 @@ El entorno registrado utiliza Windows, Python 3.13.17 y VS Code con las extensio
 5. Reiniciar el kernel, ejecutar **Run All** y guardar las salidas.
 
 Cada notebook conserva las exportaciones en las carpetas de su evaluación. La carpeta `.venv` y los archivos temporales se excluyen mediante `.gitignore`.
+
+## Integración de las evaluaciones
+
+Se abrirá un Pull Request desde `entrega-s1` hacia `main` para consolidar la Formativa 1 (F1) y la Sumativa 1 (S1), incluyendo notebooks, informes, evidencias estadísticas, figuras y documentación.
