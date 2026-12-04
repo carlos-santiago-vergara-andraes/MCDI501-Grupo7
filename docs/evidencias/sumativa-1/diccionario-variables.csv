@@ -1,0 +1,12 @@
+variable,tipo_almacenamiento,tipo_estadistico,rol
+SeriousDlqin2yrs,int64,Categórica nominal binaria,Objetivo
+RevolvingUtilizationOfUnsecuredLines,float64,Cuantitativa continua,Predictora
+age,int64,Cuantitativa discreta,Predictora
+NumberOfTime30-59DaysPastDueNotWorse,int64,Cuantitativa discreta,Predictora
+DebtRatio,float64,Cuantitativa continua,Predictora
+MonthlyIncome,float64,Cuantitativa continua,Predictora
+NumberOfOpenCreditLinesAndLoans,int64,Cuantitativa discreta,Predictora
+NumberOfTimes90DaysLate,int64,Cuantitativa discreta,Predictora
+NumberRealEstateLoansOrLines,int64,Cuantitativa discreta,Predictora
+NumberOfTime60-89DaysPastDueNotWorse,int64,Cuantitativa discreta,Predictora
+NumberOfDependents,float64,Cuantitativa discreta,Predictora

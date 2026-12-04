@@ -1,0 +1,7 @@
+variable,morosidad,n,q1,mediana,q3,fuera_bigotes
+age,0,139973,42.0,52.0,63.0,104
+age,1,10026,36.0,45.0,54.0,91
+MonthlyIncome,0,111912,3461.0,5466.0,8333.0,4577
+MonthlyIncome,1,8357,2963.0,4500.0,6800.0,430
+NumberOfOpenCreditLinesAndLoans,0,139974,5.0,8.0,11.0,3701
+NumberOfOpenCreditLinesAndLoans,1,10026,4.0,7.0,11.0,219

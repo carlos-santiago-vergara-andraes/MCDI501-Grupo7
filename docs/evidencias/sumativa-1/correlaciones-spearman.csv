@@ -1,0 +1,4 @@
+,RevolvingUtilizationOfUnsecuredLines,DebtRatio,MonthlyIncome
+RevolvingUtilizationOfUnsecuredLines,1.0,0.07656356918634691,-0.07820591340521367
+DebtRatio,0.07656356918634691,1.0,-0.13093165485599076
+MonthlyIncome,-0.07820591340521367,-0.13093165485599076,1.0

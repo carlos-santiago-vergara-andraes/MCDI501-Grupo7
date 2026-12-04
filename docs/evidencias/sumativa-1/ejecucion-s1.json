@@ -1,0 +1,49 @@
+{
+  "evaluacion": "Sumativa 1",
+  "dataset_sha256": "3a487359db1e751bee0a7a163768e62af189a5d5c978166ad3598dbf18e25c0c",
+  "python": "3.13.17",
+  "interprete": "c:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7\\.venv\\Scripts\\python.exe",
+  "versiones": {
+    "ipykernel": "7.4.0",
+    "jupyterlab": "4.6.6",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2"
+  },
+  "filas_originales": 150000,
+  "filas_analiticas": 150000,
+  "semilla_graficos": 42,
+  "csv": [
+    "asociacion-atrasos-morosidad.csv",
+    "boxplots-resumen.csv",
+    "calidad-comparacion-faltantes.csv",
+    "calidad-controles.csv",
+    "calidad-faltantes-originales.csv",
+    "correlaciones-n-pares.csv",
+    "correlaciones-pearson.csv",
+    "correlaciones-spearman.csv",
+    "descriptivos-analiticos.csv",
+    "descriptivos-originales.csv",
+    "diagnostico-edad-por-morosidad.csv",
+    "diccionario-variables.csv",
+    "dispersion-muestreo.csv",
+    "frecuencias-esperadas.csv",
+    "frecuencias-objetivo.csv",
+    "intervalos-confianza.csv",
+    "prueba-chi-cuadrado.csv",
+    "prueba-welch-edad.csv",
+    "recorte-visual-ingreso.csv",
+    "resumen-contrastes.csv",
+    "sensibilidad-perfiles-coincidentes.csv"
+  ],
+  "figuras": [
+    "boxplots-por-morosidad.png",
+    "correlaciones-continuas.png",
+    "dispersion-continuas.png",
+    "distribucion-morosidad.png",
+    "distribuciones-predictoras.png",
+    "probabilidad-normal-edad-por-grupo.png"
+  ]
+}
