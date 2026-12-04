@@ -1,4 +1,3 @@
-variable_x,variable_y,n_disponibles,n_grafico,semilla
-RevolvingUtilizationOfUnsecuredLines,DebtRatio,150000,10000,42
-RevolvingUtilizationOfUnsecuredLines,MonthlyIncome,120269,10000,42
-DebtRatio,MonthlyIncome,120269,10000,42
+panel,variable_x,variable_y,n_pares_disponibles,n_graficados,semilla,transformacion_visual
+1,ProductRelated,ProductRelated_Duration,11097,2000,42,log1p
+2,BounceRates,ExitRates,11097,2000,42,Ninguna

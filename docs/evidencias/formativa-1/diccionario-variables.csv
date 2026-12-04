@@ -1,0 +1,19 @@
+variable,descripcion,tipo_estadistico,almacenamiento_original,rol
+Administrative,Páginas administrativas visitadas,Cuantitativa discreta,int64,Predictora
+Administrative_Duration,Tiempo en páginas administrativas (segundos),Cuantitativa continua,float64,Predictora
+Informational,Páginas informativas visitadas,Cuantitativa discreta,int64,Predictora
+Informational_Duration,Tiempo en páginas informativas (segundos),Cuantitativa continua,float64,Predictora
+ProductRelated,Páginas de productos visitadas,Cuantitativa discreta,int64,Predictora
+ProductRelated_Duration,Tiempo en páginas de productos (segundos),Cuantitativa continua,float64,Predictora
+BounceRates,Métrica de tasa de rebote,Cuantitativa continua,float64,Predictora
+ExitRates,Métrica de tasa de salida,Cuantitativa continua,float64,Predictora
+PageValues,Valor medio de las páginas visitadas,Cuantitativa continua,float64,Predictora
+SpecialDay,Índice de proximidad a fecha especial (0 a 1),Cuantitativa acotada (índice),float64,Predictora
+Month,Mes de la sesión,Nominal,str,Predictora
+OperatingSystems,Código de sistema operativo,Nominal,int64,Predictora
+Browser,Código de navegador,Nominal,int64,Predictora
+Region,Código de región,Nominal,int64,Predictora
+TrafficType,Código de tipo de tráfico,Nominal,int64,Predictora
+VisitorType,Tipo de visitante,Nominal,str,Predictora
+Weekend,Indicador de fin de semana,Nominal binaria,bool,Predictora
+Revenue,Sesión que terminó en compra,Nominal binaria,bool,Objetivo

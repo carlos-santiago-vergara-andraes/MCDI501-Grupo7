@@ -1,7 +1,5 @@
-variable,morosidad,n,q1,mediana,q3,fuera_bigotes
-age,0,139973,42.0,52.0,63.0,104
-age,1,10026,36.0,45.0,54.0,91
-MonthlyIncome,0,111912,3461.0,5466.0,8333.0,4577
-MonthlyIncome,1,8357,2963.0,4500.0,6800.0,430
-NumberOfOpenCreditLinesAndLoans,0,139974,5.0,8.0,11.0,3701
-NumberOfOpenCreditLinesAndLoans,1,10026,4.0,7.0,11.0,219
+variable,compra,n,media,mediana,p25,p75,minimo,maximo
+ProductRelated,False,10422,28.71464210324314,16.0,6.0,35.0,0.0,705.0
+ProductRelated,True,1908,48.2101677148847,29.0,15.0,57.0,0.0,534.0
+ProductRelated_Duration,False,9387,1071.5013702821702,507.3333333,150.20833335,1324.375,0.0,63973.52223
+ProductRelated_Duration,True,1710,1859.4746593861753,1098.0666664999999,541.5684524,2260.56329375,0.0,27009.85943

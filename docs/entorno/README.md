@@ -1,28 +1,28 @@
 # Entorno de desarrollo — MCDI501
 
-Documentación del entorno local del proyecto `MCDI501-Grupo7`, utilizado en la Formativa 1 de Estadística computacional para la toma de decisiones, Universidad Andrés Bello.
+Entorno de Windows utilizado en F1 y S1 con Online Shoppers Purchasing Intention. Integrante: Carlos Vergara Andraes. Grupo: 7.
 
-Integrante: Carlos Vergara Andraes. Grupo: 7.
-
-## Documentación
-
-- [Instalación, versiones y reconstrucción del entorno](instalacion_entorno.md).
-- [Ejecución de la Formativa 1 en VS Code](ejecucion_f1.md).
-- [Notebook de la Formativa 1](../../03-evaluaciones/formativa-1-eda-inferencia/01-exploracion-inicial.ipynb).
-- [Dependencias directas](../../requirements.txt).
-- [Inventario de versiones del entorno](../../requirements.lock.txt).
-- [Registro estructurado del entorno](../evidencias/entorno_desarrollo.json).
-- [Fuente e integridad del dataset](../datos/fuente_dataset.md).
-
-## Estado de las comprobaciones
-
-| Comprobación | Resultado registrado |
+| Documento | Contenido |
 |---|---|
-| Python | 3.13.17, 64 bits |
-| Kernel del notebook | `.venv\Scripts\python.exe` de `MCDI501-Grupo7`, confirmado mediante `sys.executable` |
-| Dependencias directas | Siete versiones registradas en el notebook y coincidentes con `requirements.txt` |
-| Compatibilidad de dependencias | `pip check`: `No broken requirements found.` |
-| Ejecución del notebook | 15 celdas de código ejecutadas en orden, sin errores guardados |
-| Inventario del entorno | `requirements.lock.txt` generado, con 101 paquetes y versiones fijadas |
+| [instalacion_entorno.md](instalacion_entorno.md) | Configuración, dependencias y selección del kernel |
+| [ejecucion_f1.md](ejecucion_f1.md) | Secuencia y exportaciones de las 13 celdas de F1 |
+| [ejecucion_s1.md](ejecucion_s1.md) | Secuencia y exportaciones de las 20 celdas de S1 |
+| [entorno_desarrollo.json](../evidencias/entorno_desarrollo.json) | Registro estructurado y procedencia de las verificaciones |
+| [fuente_dataset.md](../datos/fuente_dataset.md) | Fuente, integridad y preparación MCAR |
+| [requirements.txt](../../requirements.txt) | Siete dependencias directas |
+| [requirements.lock.txt](../../requirements.lock.txt) | Inventario de 101 paquetes y versiones |
 
-Las comprobaciones se sustentan en las salidas de PowerShell, el notebook ejecutado y los archivos de dependencias del proyecto. Una reproducción independiente desde un clon limpio no está documentada.
+## Verificaciones registradas
+
+| Comprobación | Evidencia |
+|---|---|
+| Python | 3.13.17 en ambos notebooks |
+| Sistema | Windows 11, `Windows-11-10.0.26300-SP0` |
+| Kernel efectivo | `.venv\Scripts\python.exe` de `MCDI501-Grupo7`, según `sys.executable` |
+| Versiones verificadas en las ejecuciones | NumPy 2.5.5, pandas 3.1.2, SciPy 1.18.1 y Matplotlib 3.11.2 |
+| F1 | 13 celdas consecutivas, sin errores; 17 CSV, cuatro PNG y un registro JSON |
+| S1 | 20 celdas consecutivas, sin errores; 25 CSV, siete PNG y un registro JSON |
+| Dependencias | Siete versiones directas coincidentes con el inventario de 101 paquetes |
+| Compatibilidad declarada | Salida de PowerShell conservada: `No broken requirements found.` |
+
+Las versiones de Git, VS Code, pip y las otras herramientas instaladas proceden del registro de configuración aportado. Las cuatro versiones de análisis, el intérprete y la ejecución se comprueban en las salidas de los notebooks actualizados.

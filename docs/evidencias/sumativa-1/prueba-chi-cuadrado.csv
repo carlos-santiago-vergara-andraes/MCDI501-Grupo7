@@ -1,2 +1,2 @@
-n,chi_cuadrado,grados_libertad,p_para_informe,frecuencia_esperada_minima,V_de_Cramer,decision,alfa,p_valor_maquina,p_menor_0001
-149731,8712.593637663016,1,< 0.001,1564.5439287789436,0.24122252925022328,Rechazar H0,0.05,0.0,True
+contraste,chi2,gl,n,p_valor,alfa,minima_esperada,v_cramer,decision
+VisitorType vs Revenue,135.2519228192047,2,12330,4.269904152293867e-30,0.05,13.153284671532846,0.10473460176130583,Rechazar H0

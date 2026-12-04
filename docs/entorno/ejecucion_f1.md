@@ -1,135 +1,82 @@
 # Ejecución de la Formativa 1 en VS Code
 
-Asignatura: MCDI501 — Estadística computacional para la toma de decisiones.  
-Integrante: Carlos Vergara Andraes. Grupo: 7.
+MCDI501, Grupo 7. Integrante: Carlos Vergara Andraes. Dataset: Online Shoppers Purchasing Intention.
 
-## 1. Alcance y ubicación
+## Notebook e insumos
 
-Este documento describe la ejecución del notebook de la Formativa 1 en el proyecto `MCDI501-Grupo7`. El notebook conserva 15 celdas de código ejecutadas en orden, con contadores del 1 al 15 y sin errores en las salidas guardadas.
+Notebook: `03-evaluaciones/formativa-1-eda-inferencia/01-exploracion-inicial.ipynb`. La versión revisada conserva **13 celdas de código consecutivas, sin errores**, ejecutadas con Python 3.13.17 y el intérprete `.venv` de `MCDI501-Grupo7`.
 
-| Elemento | Ubicación |
+| Insumo | Ruta desde la raíz |
 |---|---|
-| Carpeta local del proyecto | `C:\Users\devco\Documents\Magister\MCDI501-Grupo7` |
-| Notebook | `03-evaluaciones/formativa-1-eda-inferencia/01-exploracion-inicial.ipynb` |
-| Intérprete | `C:\Users\devco\Documents\Magister\MCDI501-Grupo7\.venv\Scripts\python.exe` |
-| Dataset | `data/raw/cs-training.csv` |
-| Dependencias directas | `requirements.txt` |
-| Inventario de versiones del entorno | `requirements.lock.txt` |
+| CSV original | `data/raw/online_shoppers_intention.csv` |
+| Copia MCAR | `data/processed/online_shoppers_intention_mcar.csv` |
+| Valores ocultados | `docs/evidencias/datos/valores-originales-mcar.csv` |
 
-El notebook se encuentra dentro de la carpeta de la evaluación. Su segunda celda busca la raíz del proyecto desde el directorio de trabajo y sus directorios superiores, identificando la carpeta que contiene tanto `data/raw/cs-training.csv` como `requirements.txt`. Las rutas de entrada y salida se construyen a partir de esa raíz.
+La segunda celda busca la raíz desde el directorio actual y sus superiores, mediante la existencia del CSV original. Comprueba su SHA-256, las dimensiones, las columnas no modificadas, los faltantes y el respaldo. Las rutas de salida se construyen desde esa raíz.
 
-## 2. Entorno registrado
+## Procedimiento
 
-La primera celda registra Python 3.13.17 y el intérprete del entorno virtual de `MCDI501-Grupo7`. Las versiones obtenidas desde el kernel son:
+1. Abrir la carpeta completa del proyecto en VS Code.
+2. Abrir el notebook indicado arriba.
+3. Seleccionar `.venv\Scripts\python.exe` del proyecto en **Select Kernel**.
+4. Reiniciar el kernel, ejecutar **Run All** y guardar el notebook con las salidas.
+5. Comprobar que los contadores van de 1 a 13 y que la última celda informa 17 CSV y 4 figuras.
 
-| Paquete | Versión |
+La primera celda muestra el intérprete efectivo, Python y las versiones NumPy 2.5.5, pandas 3.1.2, SciPy 1.18.1 y Matplotlib 3.11.2. La instalación se documenta en [instalacion_entorno.md](instalacion_entorno.md).
+
+## Secuencia de celdas de código
+
+| Celda | Contenido |
 |---|---|
-| ipykernel | 7.4.0 |
-| JupyterLab | 4.6.6 |
-| NumPy | 2.5.5 |
-| pandas | 3.1.2 |
-| SciPy | 1.18.1 |
-| Matplotlib | 3.11.2 |
-| seaborn | 0.13.2 |
+| 1 | Intérprete, sistema y versiones de análisis |
+| 2 | Localización de raíz, carga de los tres insumos y validación de integridad |
+| 3 | Diccionario, clasificación estadística y rol de las variables |
+| 4 | Calidad, coincidencias y datos perdidos originales/MCAR |
+| 5 | Frecuencias y figura del objetivo Revenue |
+| 6 | Descriptivos originales, analíticos y comparación por MCAR |
+| 7 | Frecuencias de las ocho variables categóricas |
+| 8 | Histogramas de páginas de productos, duración y rebote |
+| 9 | Pearson, Spearman, tamaños por pareja y gráfico de navegación |
+| 10 | Tres medias y proporción de compra con intervalos del 95 % |
+| 11 | Chi-cuadrado de tipo de visitante y compra, esperadas y V de Cramér |
+| 12 | Tasas de compra e intervalos de Wilson por tipo de visitante |
+| 13 | Síntesis y registro JSON de ejecución |
 
-Las importaciones y los procedimientos estadísticos del notebook se completaron sin errores. La comprobación de dependencias realizada en PowerShell con el intérprete de este proyecto produjo `No broken requirements found.`. Este resultado y las salidas del notebook verifican aspectos distintos: compatibilidad de dependencias instaladas y funcionamiento del análisis, respectivamente.
+## Datos y tratamiento
 
-La instalación del entorno se documenta en [instalacion_entorno.md](instalacion_entorno.md).
+Se conservan 12.330 filas y 18 columnas, sin utilizar la primera columna como índice. `Revenue` contiene 1.908 compras y 10.422 no compras. La copia MCAR tiene 1.233 datos perdidos en `ProductRelated_Duration` y otros 1.233 en `BounceRates`, preparados una sola vez con semilla 42. Se utilizan casos disponibles y no se imputan valores.
 
-## 3. Procedimiento de ejecución
+Los códigos nominales se excluyen de las correlaciones cuantitativas. Se conservan ceros y extremos. La [fuente del dataset](../datos/fuente_dataset.md) documenta procedencia, controles y rutina de preparación.
 
-1. Abrir la carpeta completa `MCDI501-Grupo7` en VS Code.
-2. Abrir `03-evaluaciones/formativa-1-eda-inferencia/01-exploracion-inicial.ipynb`.
-3. En **Select Kernel > Python Environments**, seleccionar `.venv\Scripts\python.exe` de `MCDI501-Grupo7`.
-4. Reiniciar el kernel y ejecutar **Run All**.
-5. Comprobar en la salida de la primera celda que el intérprete corresponde al proyecto y guardar el notebook con sus salidas.
+## Exportaciones
 
-La activación de una terminal no determina el kernel seleccionado en el notebook. La ruta impresa por `sys.executable` en la primera celda identifica el intérprete efectivo.
+En `docs/evidencias/formativa-1/`, se generan 17 CSV:
 
-La comprobación de dependencias puede repetirse desde PowerShell en la raíz del proyecto:
-
-```powershell
-Set-Location "C:\Users\devco\Documents\Magister\MCDI501-Grupo7"
-& .\.venv\Scripts\python.exe -m pip check
-```
-
-## 4. Secuencia de las celdas de código
-
-La numeración corresponde a los contadores de ejecución de las celdas de código; las celdas Markdown contienen las explicaciones e interpretaciones.
-
-| Celda de código | Contenido |
-|---|---|
-| 1 | Intérprete y versiones de las bibliotecas |
-| 2 | Localización de la raíz, carga y estructura del dataset |
-| 3 | Cantidad y porcentaje de faltantes originales |
-| 4 | Duplicados, edades no positivas y valores 96/98 en atrasos |
-| 5 | Inspección de la edad cero y coincidencia de valores señalados |
-| 6 | Clasificación estadística y rol de las variables |
-| 7 | Distribución y gráfico del objetivo binario |
-| 8 | Estadísticas descriptivas de los datos originales |
-| 9 | Creación de la copia analítica y comparación de faltantes |
-| 10 | Histogramas de edad, ingreso mensual y créditos abiertos |
-| 11 | Estadísticas descriptivas de la copia analítica |
-| 12 | Asimetría y curtosis de exceso |
-| 13 | Correlaciones de Pearson y Spearman, tamaños por pareja y gráficos |
-| 14 | Estimaciones puntuales e intervalos de confianza del 95 % |
-| 15 | Tabla de contingencia, chi-cuadrado y V de Cramér |
-
-## 5. Datos y tratamiento registrado
-
-El CSV contiene 150.000 filas y 11 variables, utilizando la primera columna como índice. Los resultados iniciales son:
-
-| Comprobación | Resultado |
-|---|---|
-| Faltantes en `MonthlyIncome` | 29.731 (19,82 %) |
-| Faltantes en `NumberOfDependents` | 3.924 (2,62 %) |
-| Casos con morosidad grave | 10.026 (6,684 %) |
-| Casos sin morosidad grave | 139.974 (93,316 %) |
-| Perfiles duplicados según las 11 variables | 609 |
-| Edad no positiva | 1 registro |
-| Valores 96/98 en los tres recuentos de atraso | 269 perfiles coincidentes |
-
-El objeto `df` conserva los datos originales. En `df_analisis` se recodifican como faltantes una edad no positiva y los valores 96/98 de las tres variables de atraso. Se mantienen las 150.000 filas y los perfiles repetidos; no se imputan valores ni se modifica el CSV. La recodificación de 96/98 se documenta como una decisión analítica provisional.
-
-El histograma de ingreso muestra valores hasta el percentil 99, correspondiente a 25.000. Se omiten 1.168 ingresos superiores únicamente de ese gráfico; los valores permanecen completos para los cálculos estadísticos.
-
-La fuente del dataset se describe en [fuente_dataset.md](../datos/fuente_dataset.md). Como comprobación complementaria de integridad, la huella SHA-256 del CSV incluido en la copia revisada del proyecto es:
-
-```text
-3a487359db1e751bee0a7a163768e62af189a5d5c978166ad3598dbf18e25c0c
-```
-
-Puede contrastarse desde la raíz con:
-
-```powershell
-Get-FileHash -LiteralPath .\data\raw\cs-training.csv -Algorithm SHA256
-```
-
-El cálculo de esta huella es complementario: no forma parte de las 15 celdas del notebook.
-
-## 6. Archivos generados
-
-Las exportaciones se realizan con rutas relativas a la raíz del proyecto.
-
-En `docs/figuras/formativa-1/`:
-
-- `distribuciones-predictoras.png`.
-- `correlaciones-continuas.png`.
-
-En `docs/evidencias/formativa-1/`:
-
+- `asociacion-visitante-compra.csv`.
+- `calidad-controles.csv`.
+- `calidad-faltantes.csv`.
+- `comparacion-descriptiva-mcar.csv`.
+- `correlaciones-n-pares.csv`.
 - `correlaciones-pearson.csv`.
 - `correlaciones-spearman.csv`.
-- `correlaciones-n-pares.csv`.
-- `intervalos-confianza.csv`.
-- `asociacion-atrasos-morosidad.csv`.
-- `prueba-chi-cuadrado.csv`.
+- `descriptivos-analiticos.csv`.
+- `descriptivos-originales.csv`.
+- `diccionario-variables.csv`.
+- `frecuencias-categoricas.csv`.
 - `frecuencias-esperadas.csv`.
+- `frecuencias-objetivo.csv`.
+- `intervalos-confianza.csv`.
+- `prueba-chi-cuadrado.csv`.
+- `tabla-contingencia-visitante-compra.csv`.
+- `tasas-visitante-intervalos.csv`.
 
-El gráfico del objetivo binario se conserva en la salida de la celda 7; el código actual no lo exporta como un PNG separado.
+Además, `ejecucion-f1.json` registra los insumos, versiones, huellas y resultados de la ejecución.
 
-## 7. Estado de la ejecución y reproducibilidad
+En `docs/figuras/formativa-1/`, se generan 4 PNG:
 
-El notebook ejecutado, los siete CSV y las dos figuras exportadas están presentes en el proyecto revisado. Los resultados numéricos exportados coinciden con los cálculos sobre el CSV incluido. Los archivos `requirements.txt` y `requirements.lock.txt` están generados y sus siete dependencias directas tienen versiones coincidentes.
+- `compra-por-tipo-visitante.png`.
+- `correlaciones-navegacion.png`.
+- `distribucion-compra.png`.
+- `distribuciones-predictoras.png`.
 
-La ejecución local del análisis está comprobada mediante las salidas guardadas. Una reproducción independiente desde un clon limpio no está documentada.
+Los resultados y gráficos del informe corresponden al notebook ejecutado. Los cambios de escala y submuestreos utilizados para visualizar no modifican las observaciones empleadas en los contrastes.
