@@ -1,0 +1,2 @@
+contraste,hipotesis_nula,alternativa,estadistico,n_con_compra,n_sin_compra,diferencia_s1_s,t_welch_s1,p_welch_s1,B,excedencias,p_permutacion,resolucion,semilla,decision
+Diferencia de duración con menos sin compra,Diferencia de medias = 0,bilateral,t de Welch permutado,1710,9387,787.9732891040051,13.63018584179144,1.256785121128963e-40,10000,0,9.999000099990002e-05,9.999000099990002e-05,20261218,Rechazar H0

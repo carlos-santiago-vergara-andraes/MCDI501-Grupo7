@@ -1,0 +1,4 @@
+variable_x,variable_y,n,pearson_s1,ic95_inferior,ic95_superior,signo_estable
+BounceRates,ExitRates,11097,0.9133253927522951,0.9065938486912308,0.9195845991205329,True
+ProductRelated_Duration,ExitRates,11097,-0.25009665477293413,-0.2735466170069968,-0.22577848394209352,True
+ProductRelated_Duration,BounceRates,9974,-0.18406012900697988,-0.20297783283180118,-0.16506153709655583,True

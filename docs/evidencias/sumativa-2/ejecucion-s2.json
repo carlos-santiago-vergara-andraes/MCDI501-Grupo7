@@ -1,0 +1,143 @@
+{
+  "evaluacion": "S2",
+  "ejecutado_utc": "2026-12-10T00:49:15.580631+00:00",
+  "versiones": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2"
+  },
+  "sistema": "Windows",
+  "interprete": "c:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7\\.venv\\Scripts\\python.exe",
+  "B": 10000,
+  "M": 10000,
+  "lote": 64,
+  "semilla_base": 20261208,
+  "semillas": {
+    "bootstrap": [
+      20261208,
+      20261209,
+      20261210
+    ],
+    "permutacion": 20261218,
+    "correlaciones": [
+      20261228,
+      20261229,
+      20261230
+    ],
+    "montecarlo": 20261238,
+    "sinteticos": 20261248,
+    "sensibilidad": [
+      20261258,
+      20261260
+    ]
+  },
+  "insumos_sha256": {
+    "data\\raw\\online_shoppers_intention.csv": "b3055ee355f59134d851d32641183cb4a8b45def7124d2f50442a042f358e0d9",
+    "data\\processed\\online_shoppers_intention_mcar.csv": "271b8d84400b437add2fe5aefbddff62bc2d6af95a0bd7a19d4fd970eacfd291",
+    "docs\\evidencias\\datos\\valores-originales-mcar.csv": "96c87b4e5c92f3799b25f257c8b36194ebaa34e52d74c7db484460621201f6b1",
+    "docs\\evidencias\\sumativa-1\\intervalos-confianza.csv": "ccad534d4c78f73f8d2e8358bf1ec855993f19af0dbf4d87a693ee66ad92c940",
+    "docs\\evidencias\\sumativa-1\\prueba-welch-duracion.csv": "2e936f4f033cec709371ffd1de75099815efe9a4e716560818335858c013ea80",
+    "docs\\evidencias\\sumativa-1\\prueba-chi-cuadrado.csv": "c73c3b717584e462cee0420fde5a931ed020fee701b292945a4cb2a7710809c3",
+    "docs\\evidencias\\sumativa-1\\correlaciones-pearson.csv": "622924912b4097694fca3d49b946568ae9c6dba2abcc07c479e87ff237df8928",
+    "docs\\evidencias\\sumativa-1\\tasas-visitante-intervalos.csv": "dbad39305c5858c8bb67679a9d30c7e84858e16ffebda5d30541d221a1b60141",
+    "docs\\evidencias\\sumativa-1\\diagnostico-duracion-por-compra.csv": "02b62db2f8c429d548a89743ba08be4b450305109a728503c75a4429a686a45b"
+  },
+  "salidas": [
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\s1-parametros-reconciliados.csv",
+      "sha256": "c70d2a0bed3e2575503d0425d6b14a6af2ff532278e92dde4e7416636da91ece"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\bootstrap-parametros.csv",
+      "sha256": "6b65eed19ad62edb2afa7d85211a60e4a2a3abf0d05b732cfd97ff2a2dcbb4c8"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\bootstrap-distribuciones.csv",
+      "sha256": "e4275d318986167f6de22ad04abc8afe0edb54f5e1446183cb5cf32b04de26e0"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\prueba-permutacion.csv",
+      "sha256": "cbacbcb2510d76f7d9428d1ad101942358af9b14f3ee407d350fa6f7d1f332ba"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\permutacion-distribucion.csv",
+      "sha256": "f8651fda95164e7e2a9d78a8bbcc67ad6026bb08e4f3b892f9e7c076c6877c76"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\correlaciones-estabilidad.csv",
+      "sha256": "e77d30c69c853f55dca4fbd28d538308be43b35fcf81a5c6c7fbd79b99ccc098"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\montecarlo-resumen.csv",
+      "sha256": "79a7b7eb1f930e456078eb913fefd412e01e0468aa0213e8adf84a97146f5c89"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\montecarlo-iteraciones.csv",
+      "sha256": "beeb8e763b71295c6334dbb201279f8a572fe37186556271e1bb395f02379a1e"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\montecarlo-convergencia.csv",
+      "sha256": "e3706cd157c58b2a597a9c64bc4254065c5fd70fad0f09ef405072e0dc46cc13"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\sinteticos-fidelidad-duracion.csv",
+      "sha256": "4f9ad23ef1b262f169d104bc11fcb61a38ad167779b234c4436b7afa155c7a84"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\sinteticos-fidelidad-categorias.csv",
+      "sha256": "209277ea8bb9781639da3f862055f91908c7b72907c85a06dc6ea4afce95b045"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\robustez-extremos.csv",
+      "sha256": "31ea3d1d8ea85bc8e3e3396d9eca2c6973b2c31f8e4c02c9314f74852edc3b36"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\observaciones-extremas.csv",
+      "sha256": "b016bf284edace3c84a0d1976d89ba35e3020aaf00a61a11465ddb1c53b198e5"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\sensibilidad-tasa.csv",
+      "sha256": "3c5f9150e35695868639ceca29e11a465eafcde301763aefb739afaa726e851f"
+    },
+    {
+      "ruta": "docs\\figuras\\sumativa-2\\bootstrap-parametros.png",
+      "sha256": "1ebed533e63b1c6b76c079a0abd79a7313bbd07bb072db05c8e54710fcb64afb"
+    },
+    {
+      "ruta": "docs\\figuras\\sumativa-2\\permutacion-duracion.png",
+      "sha256": "5bb611f8c1a6854f01c0750bae91e841a2836d472cb04f708efa4fe6c30fafbc"
+    },
+    {
+      "ruta": "docs\\figuras\\sumativa-2\\correlaciones-estabilidad.png",
+      "sha256": "66485769f7102b16e5418837053dfcf3a7bbb143a02444be491e54b8aba85676"
+    },
+    {
+      "ruta": "docs\\figuras\\sumativa-2\\montecarlo-compras.png",
+      "sha256": "2437b93d0466aaed2563f5664210d52c6fa2e5cb66f182ded1ffb5d7a24fcd27"
+    },
+    {
+      "ruta": "docs\\figuras\\sumativa-2\\montecarlo-convergencia.png",
+      "sha256": "b70bf1123309c3b132d9305fb90912b5e3390370b3eddea9bfd641e57938acee"
+    },
+    {
+      "ruta": "docs\\figuras\\sumativa-2\\sinteticos-fidelidad.png",
+      "sha256": "6e9205a4c8f2f54f9ec5ac6cbb6a58c317eaffc8e0814eb7e66f99c9f9aa3c6a"
+    },
+    {
+      "ruta": "docs\\figuras\\sumativa-2\\sensibilidad-tasa.png",
+      "sha256": "4520bb9138e5492b69bb52457bac84fbf9110936273bf45bd30d3bec9222e6b7"
+    },
+    {
+      "ruta": "data\\synthetic\\sumativa-2\\online-shoppers-parcial-lognormal.csv",
+      "sha256": "0594e5530b5aca54d34f5f4cb02507cae37b1253e3ab77f665b0a82c985f027b"
+    },
+    {
+      "ruta": "docs\\evidencias\\sumativa-2\\resultados-validados-s2.json",
+      "sha256": "44ba3554bf8037d541d14c9a9e1c4aef765e8ad459b10a6ce2414adad5b68588"
+    }
+  ],
+  "segundos": 25.813068600000406,
+  "controles": "Completados sin errores"
+}

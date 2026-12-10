@@ -1,0 +1,263 @@
+{
+  "dataset": "Online Shoppers Purchasing Intention",
+  "evaluacion": "S2",
+  "s1_referencia": "42600f040fabef0291f8b5bbd5439d184ceb9370",
+  "bootstrap": [
+    {
+      "parametro": "Revenue",
+      "estimacion": 0.15474452554744525,
+      "clasico_inferior": 0.1483608883642759,
+      "clasico_superior": 0.1611281627306146,
+      "percentil_inferior": 0.14825628548256287,
+      "percentil_superior": 0.16123276561232766,
+      "bca_inferior": 0.14841849148418493,
+      "bca_superior": 0.16139497161394972,
+      "error_estandar_bootstrap": 0.0033018028139857572,
+      "B": 10000,
+      "semilla": 20261208
+    },
+    {
+      "parametro": "ProductRelated_Duration",
+      "estimacion": 1192.9246670621874,
+      "clasico_inferior": 1157.112701960719,
+      "clasico_superior": 1228.7366321636557,
+      "percentil_inferior": 1158.4614304114175,
+      "percentil_superior": 1229.536128578393,
+      "bca_inferior": 1159.257456661324,
+      "bca_superior": 1230.3286659878913,
+      "error_estandar_bootstrap": 18.186130243129305,
+      "B": 10000,
+      "semilla": 20261209
+    },
+    {
+      "parametro": "diferencia_duracion",
+      "estimacion": 787.9732891040051,
+      "clasico_inferior": 674.601800277567,
+      "clasico_superior": 901.3447779304431,
+      "percentil_inferior": 677.7272279192695,
+      "percentil_superior": 904.8799285279501,
+      "bca_inferior": 679.7257344210127,
+      "bca_superior": 907.0649441718363,
+      "error_estandar_bootstrap": 58.129111494931124,
+      "B": 10000,
+      "semilla": 20261210
+    }
+  ],
+  "permutacion": [
+    {
+      "contraste": "Diferencia de duración con menos sin compra",
+      "hipotesis_nula": "Diferencia de medias = 0",
+      "alternativa": "bilateral",
+      "estadistico": "t de Welch permutado",
+      "n_con_compra": 1710,
+      "n_sin_compra": 9387,
+      "diferencia_s1_s": 787.9732891040051,
+      "t_welch_s1": 13.63018584179144,
+      "p_welch_s1": 1.256785121128963e-40,
+      "B": 10000,
+      "excedencias": 0,
+      "p_permutacion": 9.999000099990002e-05,
+      "resolucion": 9.999000099990002e-05,
+      "semilla": 20261218,
+      "decision": "Rechazar H0"
+    }
+  ],
+  "correlaciones": [
+    {
+      "variable_x": "BounceRates",
+      "variable_y": "ExitRates",
+      "n": 11097,
+      "pearson_s1": 0.9133253927522951,
+      "ic95_inferior": 0.9065938486912308,
+      "ic95_superior": 0.9195845991205329,
+      "signo_estable": true
+    },
+    {
+      "variable_x": "ProductRelated_Duration",
+      "variable_y": "ExitRates",
+      "n": 11097,
+      "pearson_s1": -0.25009665477293413,
+      "ic95_inferior": -0.2735466170069968,
+      "ic95_superior": -0.22577848394209352,
+      "signo_estable": true
+    },
+    {
+      "variable_x": "ProductRelated_Duration",
+      "variable_y": "BounceRates",
+      "n": 9974,
+      "pearson_s1": -0.18406012900697988,
+      "ic95_inferior": -0.20297783283180118,
+      "ic95_superior": -0.16506153709655583,
+      "signo_estable": true
+    }
+  ],
+  "montecarlo": [
+    {
+      "n_sesiones": 12330,
+      "p_s1": 0.15474452554744525,
+      "M": 10000,
+      "media_simulada": 1907.2301,
+      "media_teorica": 1908.0,
+      "q025": 1829.0,
+      "mediana": 1907.0,
+      "q975": 1985.0,
+      "prob_al_menos_1908": 0.4999,
+      "prob_binomial_exacta": 0.5038237305861366,
+      "mcse_media": 0.4002795495285477,
+      "mcse_probabilidad": 0.004999999899999999
+    }
+  ],
+  "sinteticos": [
+    {
+      "Revenue": false,
+      "n_real": 9387,
+      "n_sintetico": 10458,
+      "media_real": 1071.5013702821702,
+      "media_sintetica": 1066.5938024790798,
+      "sd_real": 1831.3346621932142,
+      "sd_sintetica": 1825.1574548589695,
+      "mediana_real": 507.3333333,
+      "mediana_sintetica": 547.0556496027025,
+      "p99_real": 8038.782201519998,
+      "p99_sintetico": 8071.705533684474,
+      "ceros_real": 0.07094918504314478,
+      "ceros_sintetico": 0.07209791547140945
+    },
+    {
+      "Revenue": true,
+      "n_real": 1710,
+      "n_sintetico": 1872,
+      "media_real": 1859.4746593861753,
+      "media_sintetica": 1872.6236249804467,
+      "sd_real": 2259.2127586471693,
+      "sd_sintetica": 2190.815353586587,
+      "mediana_real": 1098.0666664999999,
+      "mediana_sintetica": 1193.576441658808,
+      "p99_real": 11296.639590400004,
+      "p99_sintetico": 9928.654689272633,
+      "ceros_real": 0.005847953216374269,
+      "ceros_sintetico": 0.004273504273504274
+    }
+  ],
+  "robustez": [
+    {
+      "escenario": "Datos observados",
+      "media_con": 1859.4746593861753,
+      "media_sin": 1071.5013702821702,
+      "diferencia_s": 787.9732891040051
+    },
+    {
+      "escenario": "Limitación p99 por grupo",
+      "media_con": 1830.1771137471112,
+      "media_sin": 1027.9575287688945,
+      "diferencia_s": 802.2195849782167
+    }
+  ],
+  "observaciones_a_revisar_s3": [
+    {
+      "Revenue": false,
+      "ProductRelated_Duration": 63973.52223,
+      "fila_csv_base_0": 8071,
+      "limite_p99_grupo": 8038.782201519998
+    },
+    {
+      "Revenue": false,
+      "ProductRelated_Duration": 43171.23338,
+      "fila_csv_base_0": 5152,
+      "limite_p99_grupo": 8038.782201519998
+    },
+    {
+      "Revenue": false,
+      "ProductRelated_Duration": 29970.46597,
+      "fila_csv_base_0": 9238,
+      "limite_p99_grupo": 8038.782201519998
+    },
+    {
+      "Revenue": true,
+      "ProductRelated_Duration": 27009.85943,
+      "fila_csv_base_0": 8784,
+      "limite_p99_grupo": 11296.639590400004
+    },
+    {
+      "Revenue": false,
+      "ProductRelated_Duration": 24844.1562,
+      "fila_csv_base_0": 8308,
+      "limite_p99_grupo": 8038.782201519998
+    },
+    {
+      "Revenue": false,
+      "ProductRelated_Duration": 23888.81,
+      "fila_csv_base_0": 7662,
+      "limite_p99_grupo": 8038.782201519998
+    },
+    {
+      "Revenue": false,
+      "ProductRelated_Duration": 23342.08205,
+      "fila_csv_base_0": 6684,
+      "limite_p99_grupo": 8038.782201519998
+    },
+    {
+      "Revenue": false,
+      "ProductRelated_Duration": 23050.10414,
+      "fila_csv_base_0": 6165,
+      "limite_p99_grupo": 8038.782201519998
+    },
+    {
+      "Revenue": false,
+      "ProductRelated_Duration": 21857.04648,
+      "fila_csv_base_0": 5916,
+      "limite_p99_grupo": 8038.782201519998
+    },
+    {
+      "Revenue": true,
+      "ProductRelated_Duration": 21672.24425,
+      "fila_csv_base_0": 8972,
+      "limite_p99_grupo": 11296.639590400004
+    }
+  ],
+  "sensibilidad": [
+    {
+      "escenario": "Tasa -10%",
+      "factor_relativo": 0.9,
+      "p_escenario": 0.13927007299270072,
+      "compras_esperadas": 1717.1999999999998,
+      "media_simulada": 1717.5758,
+      "q025": 1642.0,
+      "q975": 1794.0,
+      "M": 10000
+    },
+    {
+      "escenario": "Base",
+      "factor_relativo": 1.0,
+      "p_escenario": 0.15474452554744525,
+      "compras_esperadas": 1908.0,
+      "media_simulada": 1907.2301,
+      "q025": 1829.0,
+      "q975": 1985.0,
+      "M": 10000
+    },
+    {
+      "escenario": "Tasa +10%",
+      "factor_relativo": 1.1,
+      "p_escenario": 0.17021897810218978,
+      "compras_esperadas": 2098.8,
+      "media_simulada": 2098.7654,
+      "q025": 2016.0,
+      "q975": 2182.0,
+      "M": 10000
+    }
+  ],
+  "limites": [
+    "Independencia y comparabilidad asumidas, no demostradas.",
+    "Monte Carlo mantiene p fija; no incorpora su incertidumbre de estimación.",
+    "Permutación de Welch: aproximación para igualdad de medias con varianzas diferentes; exacta solo con intercambiabilidad.",
+    "Sintéticos parciales: no sustituyen datos reales ni validan todo el conjunto.",
+    "Limitar extremos cambia el estimando; sensibilidad de p no acredita causalidad."
+  ],
+  "para_s3": [
+    "Separar entrenamiento y evaluación antes de ajustar imputaciones o transformaciones.",
+    "Usar valores ocultos solo como referencia de evaluación, no como entrada del ajuste.",
+    "Excluir PageValues del modelo base de S3 hasta verificar su disponibilidad antes del resultado de compra.",
+    "Revisar redundancia rebote/salida y evaluar métodos sensibles a colas y ceros."
+  ]
+}
