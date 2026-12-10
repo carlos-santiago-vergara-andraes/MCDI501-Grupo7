@@ -1,0 +1,2 @@
+n_sesiones,p_s1,M,media_simulada,media_teorica,q025,mediana,q975,prob_al_menos_1908,prob_binomial_exacta,mcse_media,mcse_probabilidad
+12330,0.15474452554744525,10000,1907.2301,1908.0,1829.0,1907.0,1985.0,0.4999,0.5038237305861366,0.4002795495285477,0.004999999899999999
