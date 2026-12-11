@@ -1,0 +1,75 @@
+{
+  "evaluacion": "F2",
+  "ejecutado_utc": "2026-12-11T01:19:06.480488+00:00",
+  "sistema": "Windows",
+  "interprete": "c:\\Users\\devco\\Documents\\Magister\\MCDI501-Grupo7\\.venv\\Scripts\\python.exe",
+  "versiones": {
+    "python": "3.13.17",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "scipy": "1.18.1",
+    "matplotlib": "3.11.2",
+    "scikit-learn": "1.8.0",
+    "statsmodels": "0.15.0"
+  },
+  "semilla": 42,
+  "predictores": [
+    "ProductRelated_Duration",
+    "ExitRates",
+    "VisitorType"
+  ],
+  "n_train": 8631,
+  "n_test": 3699,
+  "umbral": 0.5,
+  "imputacion": "mediana ajustada solo en entrenamiento",
+  "medianas": {
+    "ProductRelated_Duration": 595.0095238,
+    "ExitRates": 0.025012117
+  },
+  "metricas": {
+    "accuracy": 0.8440118951067856,
+    "precision": 0.2727272727272727,
+    "recall": 0.005244755244755245,
+    "f1": 0.010291595197255575,
+    "roc_auc": 0.7029506710111124,
+    "accuracy_siempre_sin_compra": 0.8453636117869695,
+    "umbral": 0.5,
+    "TN": 3119,
+    "FP": 8,
+    "FN": 569,
+    "TP": 3
+  },
+  "insumos_sha256": {
+    "data\\processed\\online_shoppers_intention_mcar.csv": "271b8d84400b437add2fe5aefbddff62bc2d6af95a0bd7a19d4fd970eacfd291",
+    "docs\\evidencias\\sumativa-1\\prueba-welch-duracion.csv": "2e936f4f033cec709371ffd1de75099815efe9a4e716560818335858c013ea80",
+    "docs\\evidencias\\sumativa-1\\prueba-chi-cuadrado.csv": "c73c3b717584e462cee0420fde5a931ed020fee701b292945a4cb2a7710809c3",
+    "docs\\evidencias\\sumativa-1\\tasas-visitante-intervalos.csv": "dbad39305c5858c8bb67679a9d30c7e84858e16ffebda5d30541d221a1b60141",
+    "docs\\evidencias\\sumativa-1\\descriptivos-analiticos.csv": "451a933c15be61e3bf712a3f14424dc7a5084849ad396bb2b84bae7edb46ad23",
+    "docs\\evidencias\\sumativa-1\\correlaciones-pearson.csv": "622924912b4097694fca3d49b946568ae9c6dba2abcc07c479e87ff237df8928",
+    "docs\\evidencias\\sumativa-2\\resultados-validados-s2.json": "44ba3554bf8037d541d14c9a9e1c4aef765e8ad459b10a6ce2414adad5b68588",
+    "docs\\evidencias\\sumativa-2\\observaciones-extremas.csv": "b016bf284edace3c84a0d1976d89ba35e3020aaf00a61a11465ddb1c53b198e5"
+  },
+  "salidas": [
+    {
+      "ruta": "docs\\evidencias\\formativa-2\\coeficientes-logistica.csv",
+      "sha256": "ce538887d3d63fc35a2ed380bbff522b3f2cb66611739bb4260a4b6947fb0783"
+    },
+    {
+      "ruta": "docs\\evidencias\\formativa-2\\vif.csv",
+      "sha256": "50f654cc0e15523e25e9b9e9e1e36424b118687c1ef436a882915aff082ec1f9"
+    },
+    {
+      "ruta": "docs\\evidencias\\formativa-2\\metricas-prueba.csv",
+      "sha256": "33d5525be1f89ce21fd34dd5a7193e69b2a9de2cb748d4fb2074663e60456bbe"
+    },
+    {
+      "ruta": "docs\\figuras\\formativa-2\\matriz-confusion.png",
+      "sha256": "3e74e8a43d43511a15569301e69df644d68207c2012abab225d09661c841e384"
+    },
+    {
+      "ruta": "docs\\figuras\\formativa-2\\curva-roc.png",
+      "sha256": "1e954f721fccb4ee4b1c3a3c0783254f871ddb18aace8d1a6f836f06d64b9f03"
+    }
+  ],
+  "controles": "Completados sin errores"
+}
