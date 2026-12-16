@@ -1,0 +1,22 @@
+conjunto,predictor,vif
+"10 numéricas, escala original",Administrative,1.9172214089743964
+"10 numéricas, escala original",Administrative_Duration,1.6946078591331222
+"10 numéricas, escala original",Informational,1.8819800531096365
+"10 numéricas, escala original",Informational_Duration,1.754605062507295
+"10 numéricas, escala original",ProductRelated,4.4310192114700415
+"10 numéricas, escala original",ProductRelated_Duration,4.424243548560047
+"10 numéricas, escala original",BounceRates,6.731882501761629
+"10 numéricas, escala original",ExitRates,7.353052869058681
+"10 numéricas, escala original",PageValues,1.0481604193969942
+"10 numéricas, escala original",SpecialDay,1.0219306641311168
+Sin rebote ni duraciones administrativa/informativa,Administrative,1.3921258493464566
+Sin rebote ni duraciones administrativa/informativa,Informational,1.2781149527831739
+Sin rebote ni duraciones administrativa/informativa,ProductRelated,4.111415742247943
+Sin rebote ni duraciones administrativa/informativa,ProductRelated_Duration,3.937973296422544
+Sin rebote ni duraciones administrativa/informativa,ExitRates,1.1867450560466943
+Sin rebote ni duraciones administrativa/informativa,PageValues,1.0387266278883514
+Sin rebote ni duraciones administrativa/informativa,SpecialDay,1.0197825296985912
+"Modelo seleccionado, diseño transformado",ProductRelated_Duration,2.5365741431558555
+"Modelo seleccionado, diseño transformado",ExitRates,2.6063701089283424
+"Modelo seleccionado, diseño transformado",VisitorType_New_Visitor,1.1293178923155234
+"Modelo seleccionado, diseño transformado",VisitorType_Other,1.0090651921534506

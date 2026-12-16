@@ -1,0 +1,10 @@
+subconjunto,estrategia,n_entrada,n_salida,n_eliminadas
+entrenamiento,eliminacion,8631,6976,1655
+entrenamiento,mediana,8631,8631,0
+entrenamiento,regresion,8631,8631,0
+prueba,eliminacion,3699,2998,701
+prueba,mediana,3699,3699,0
+prueba,regresion,3699,3699,0
+total,eliminacion,12330,9974,2356
+total,mediana,12330,12330,0
+total,regresion,12330,12330,0

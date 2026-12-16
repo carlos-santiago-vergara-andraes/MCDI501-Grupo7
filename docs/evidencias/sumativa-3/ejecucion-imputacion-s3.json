@@ -1,0 +1,40 @@
+{
+  "fecha_utc": "2026-12-16T02:15:02.251683+00:00",
+  "etapa": "S3: tratamiento de datos faltantes",
+  "entorno": {
+    "sistema": "Windows",
+    "versiones": {
+      "python": "3.13.17",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "insumos_sha256": {
+    "data\\processed\\online_shoppers_intention_mcar.csv": "271b8d84400b437add2fe5aefbddff62bc2d6af95a0bd7a19d4fd970eacfd291",
+    "docs\\evidencias\\datos\\valores-originales-mcar.csv": "96c87b4e5c92f3799b25f257c8b36194ebaa34e52d74c7db484460621201f6b1",
+    "docs\\evidencias\\sumativa-1\\calidad-faltantes.csv": "cf522e4aec457c099291f0d118f4709db406cb25c1cef26de9008cc039a9bafb",
+    "docs\\evidencias\\sumativa-1\\correlaciones-pearson.csv": "622924912b4097694fca3d49b946568ae9c6dba2abcc07c479e87ff237df8928",
+    "docs\\evidencias\\sumativa-2\\correlaciones-estabilidad.csv": "e77d30c69c853f55dca4fbd28d538308be43b35fcf81a5c6c7fbd79b99ccc098"
+  },
+  "archivos_sha256": {
+    "docs\\evidencias\\sumativa-3\\imputacion-particion.csv": "6ddd54d1fa0c52bc006c159cd0ce3f6b9272d6923bd5f555cfe371c1e2bd826d",
+    "docs\\evidencias\\sumativa-3\\imputacion-resumen-particion.csv": "8312aed32b2c5e7ff9b2289e42899173876a5b3b49f7ca962f2e49db4667b70f",
+    "docs\\evidencias\\sumativa-3\\imputacion-predictores.csv": "d0f1a5e365e45c7f6e5ca1894bef167c851b205735d93e5b893cb6bad24279e4",
+    "docs\\evidencias\\sumativa-3\\imputacion-coeficientes.csv": "75d16035785b344365dcc023ba3ada270bc1c32fe12d0d1a38b29abe4489a090",
+    "docs\\evidencias\\sumativa-3\\imputacion-diagnosticos.csv": "35b234cf3bd38d9bcd8bd28811bc6c208b24178487a1617d5e04b3e3ed1cd5b3",
+    "docs\\evidencias\\sumativa-3\\imputacion-vif.csv": "ec3c6f5c70e975dac6d0b73da453e82cb363bf4f2d0b123e83466ab3ffb7eeb4",
+    "docs\\evidencias\\sumativa-3\\imputacion-conteos.csv": "5389bb0da25f488ed60c445ae3e85084564a4c8e3500f9c31ad7ab33e2b4599d",
+    "docs\\evidencias\\sumativa-3\\imputacion-errores-ocultos.csv": "61692478645e84a6eeb8aed7189d044d1747cc5abcbfa1b0476a4fd1615dc2b2",
+    "docs\\evidencias\\sumativa-3\\imputacion-tamanos.csv": "e00d69ada0fbc703a628a4392bb276d1803b9ba9adc0bcf15a3503e82d28495d",
+    "docs\\evidencias\\sumativa-3\\imputacion-distribuciones.csv": "fc83ba628941b1169a8415a1916f38172c6d28e0fb065c7bcaf1b22ab3a7c08c",
+    "docs\\evidencias\\sumativa-3\\imputacion-correlaciones.csv": "2242a62a7e36dce40cc759bdb69430d3a2580381d8a7ac2fb9fe1b97aae7fc4b",
+    "docs\\figuras\\sumativa-3\\imputacion-diagnostico-productrelated_duration.png": "d6c5fc614ab2d3e08ac544b3049a01c758cf68f24d5077e4db53be16edf4b475",
+    "docs\\figuras\\sumativa-3\\imputacion-diagnostico-bouncerates.png": "f8e8089399bb7530b7659f08698a9633524888bc76777ee6a42067752e695f25",
+    "docs\\figuras\\sumativa-3\\imputacion-distribuciones.png": "f7e3b748fbaa33858a5161e9ae52fc449ee247eedad2de22ea7485abb711a3a7",
+    "docs\\evidencias\\sumativa-3\\resultados-imputacion-s3.json": "5a86f31db945249318f79955e1cdc187707995b5061aad48b0f8ffc41f4272ba"
+  }
+}

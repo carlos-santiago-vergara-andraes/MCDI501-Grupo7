@@ -1,0 +1,9 @@
+variable_imputada,predictor,r_s1,validada_en_s2,ic_s2_inferior,ic_s2_superior
+ProductRelated_Duration,ProductRelated,0.8584088721358805,False,,
+ProductRelated_Duration,Administrative_Duration,0.36086922555094675,False,,
+ProductRelated_Duration,Informational_Duration,0.3612219677689291,False,,
+ProductRelated_Duration,ExitRates,-0.2500966547729356,True,-0.2735466170069968,-0.22577848394209352
+BounceRates,ExitRates,0.9133253927522954,True,0.9065938486912308,0.9195845991205329
+BounceRates,Administrative,-0.22339965644663856,False,,
+BounceRates,ProductRelated,-0.20506603954025326,False,,
+BounceRates,Informational,-0.11737268671657532,False,,
