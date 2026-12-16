@@ -1,0 +1,68 @@
+{
+  "fecha_utc": "2026-12-16T02:15:41.542623+00:00",
+  "entorno": {
+    "sistema": "Windows",
+    "versiones": {
+      "python": "3.13.17",
+      "numpy": "2.5.5",
+      "pandas": "3.1.2",
+      "scipy": "1.18.1",
+      "statsmodels": "0.15.0",
+      "scikit-learn": "1.8.0",
+      "matplotlib": "3.11.2"
+    }
+  },
+  "semillas": {
+    "particion_cv": 42,
+    "bootstrap": 20261212
+  },
+  "insumos_sha256": {
+    "data\\processed\\online_shoppers_intention_mcar.csv": "271b8d84400b437add2fe5aefbddff62bc2d6af95a0bd7a19d4fd970eacfd291",
+    "docs\\evidencias\\datos\\valores-originales-mcar.csv": "96c87b4e5c92f3799b25f257c8b36194ebaa34e52d74c7db484460621201f6b1",
+    "docs\\evidencias\\sumativa-1\\calidad-faltantes.csv": "cf522e4aec457c099291f0d118f4709db406cb25c1cef26de9008cc039a9bafb",
+    "docs\\evidencias\\sumativa-1\\correlaciones-pearson.csv": "622924912b4097694fca3d49b946568ae9c6dba2abcc07c479e87ff237df8928",
+    "docs\\evidencias\\sumativa-2\\correlaciones-estabilidad.csv": "e77d30c69c853f55dca4fbd28d538308be43b35fcf81a5c6c7fbd79b99ccc098",
+    "docs\\evidencias\\sumativa-1\\prueba-welch-duracion.csv": "2e936f4f033cec709371ffd1de75099815efe9a4e716560818335858c013ea80",
+    "docs\\evidencias\\sumativa-1\\prueba-chi-cuadrado.csv": "c73c3b717584e462cee0420fde5a931ed020fee701b292945a4cb2a7710809c3"
+  },
+  "archivos_sha256": {
+    "docs\\evidencias\\sumativa-3\\imputacion-particion.csv": "6ddd54d1fa0c52bc006c159cd0ce3f6b9272d6923bd5f555cfe371c1e2bd826d",
+    "docs\\evidencias\\sumativa-3\\imputacion-resumen-particion.csv": "8312aed32b2c5e7ff9b2289e42899173876a5b3b49f7ca962f2e49db4667b70f",
+    "docs\\evidencias\\sumativa-3\\imputacion-predictores.csv": "d0f1a5e365e45c7f6e5ca1894bef167c851b205735d93e5b893cb6bad24279e4",
+    "docs\\evidencias\\sumativa-3\\imputacion-coeficientes.csv": "75d16035785b344365dcc023ba3ada270bc1c32fe12d0d1a38b29abe4489a090",
+    "docs\\evidencias\\sumativa-3\\imputacion-diagnosticos.csv": "35b234cf3bd38d9bcd8bd28811bc6c208b24178487a1617d5e04b3e3ed1cd5b3",
+    "docs\\evidencias\\sumativa-3\\imputacion-vif.csv": "ec3c6f5c70e975dac6d0b73da453e82cb363bf4f2d0b123e83466ab3ffb7eeb4",
+    "docs\\evidencias\\sumativa-3\\imputacion-conteos.csv": "5389bb0da25f488ed60c445ae3e85084564a4c8e3500f9c31ad7ab33e2b4599d",
+    "docs\\evidencias\\sumativa-3\\imputacion-errores-ocultos.csv": "61692478645e84a6eeb8aed7189d044d1747cc5abcbfa1b0476a4fd1615dc2b2",
+    "docs\\evidencias\\sumativa-3\\imputacion-tamanos.csv": "e00d69ada0fbc703a628a4392bb276d1803b9ba9adc0bcf15a3503e82d28495d",
+    "docs\\evidencias\\sumativa-3\\imputacion-distribuciones.csv": "fc83ba628941b1169a8415a1916f38172c6d28e0fb065c7bcaf1b22ab3a7c08c",
+    "docs\\evidencias\\sumativa-3\\imputacion-correlaciones.csv": "2242a62a7e36dce40cc759bdb69430d3a2580381d8a7ac2fb9fe1b97aae7fc4b",
+    "docs\\evidencias\\sumativa-3\\logistica-asociaciones-Revenue.csv": "b0036921975c1fb6165c78b7c90275c5e1087699cc7a18530979ae8410940a81",
+    "docs\\evidencias\\sumativa-3\\logistica-stepwise-aic.csv": "cd81e0ea1ed06a3ffe6fc418f9d80d996e0d7be914439b655b63925c0a4d32c6",
+    "docs\\evidencias\\sumativa-3\\logistica-candidatos-bic.csv": "8b66bf1eef91c39d480207d560fef0b53ccf5ef608f6bde949a0c7432a060853",
+    "docs\\evidencias\\sumativa-3\\logistica-validacion-cruzada.csv": "5a39ba59a1af7ef41f9f3456d4bb9a987128ddd086f5dca2b659e3d2358a65aa",
+    "docs\\evidencias\\sumativa-3\\logistica-resumen-cv.csv": "68d04e38962e9ec64b3fcba25d1b488d23e5d80c78429a1ad2fd06623074db3b",
+    "docs\\evidencias\\sumativa-3\\logistica-coeficientes.csv": "ac77c2c2269a59485beb9b601b075aa95f679ec78ea8a4f4ccfdaf69c42d9d3e",
+    "docs\\evidencias\\sumativa-3\\logistica-metricas.csv": "db9520b06d9bd4bec1cf9c92fedee67eced92e3dcd905ed9d64c30c9fea94603",
+    "docs\\evidencias\\sumativa-3\\logistica-vif.csv": "80f8350a86ae4b28149e0bc7253b84f26ebdddb6d051252f21ceb1b01cf282ca",
+    "docs\\evidencias\\sumativa-3\\logistica-impacto-pesos.csv": "eef8eb1022bebd0b28570fb6b09a303f6fc7963b482a336028d21b8f23e76dcb",
+    "docs\\evidencias\\sumativa-3\\logistica-sensibilidad-pagevalues.csv": "615a26b73ca60fe30e222915e5f754b67940880bfefc66ff89b1cdf9b86e90b2",
+    "docs\\evidencias\\sumativa-3\\logistica-residuos-influencia.csv": "032cbe6a96e39c44658070cde5e03b0a03d81ec5aee4e97e3abc401e54377a39",
+    "docs\\evidencias\\sumativa-3\\bootstrap-distribuciones-coeficientes.csv": "f6b8061e222077cf283b829efc3cfccbe92911a947711701ff0791eb8f4e30c1",
+    "docs\\evidencias\\sumativa-3\\bootstrap-coeficientes.csv": "21367e12ab3c81589edf33d169ebab43b546d34807ac5cc2286c14a330573be3",
+    "docs\\evidencias\\sumativa-3\\impacto-imputacion-metricas.csv": "7a660eba6819d2f045ccfec2b09e66bd526c08043081c146d46280738a79bd2d",
+    "docs\\evidencias\\sumativa-3\\impacto-imputacion-coeficientes.csv": "0eba52b16283e2adf98fa3fcbe7c6a8a133c0e01cfa6a415a17c5ed7832a8cf0",
+    "docs\\evidencias\\sumativa-3\\logistica-escalas.csv": "f6869aa79abc7960cc8fd49b5cf3313bb79f84ae6b19f8af596a06e26749edee",
+    "docs\\figuras\\sumativa-3\\imputacion-diagnostico-productrelated_duration.png": "d6c5fc614ab2d3e08ac544b3049a01c758cf68f24d5077e4db53be16edf4b475",
+    "docs\\figuras\\sumativa-3\\imputacion-diagnostico-bouncerates.png": "f8e8089399bb7530b7659f08698a9633524888bc76777ee6a42067752e695f25",
+    "docs\\figuras\\sumativa-3\\imputacion-distribuciones.png": "f7e3b748fbaa33858a5161e9ae52fc449ee247eedad2de22ea7485abb711a3a7",
+    "docs\\figuras\\sumativa-3\\logistica-matrices-confusion.png": "dd880bd3c47d67e48c978da7334e38b15ab06cc9f01f09fc63fde28c8711e50c",
+    "docs\\figuras\\sumativa-3\\logistica-curvas-roc.png": "3f9e2a39d9d0504f3b19175b5db64f2d72dff27c5c3884ba080d5f646553cc70",
+    "docs\\figuras\\sumativa-3\\logistica-diagnosticos.png": "8ec7af97f134137eca7e1917bdc8bf36a80e21341dc9f79fa1c712506091a1ff",
+    "docs\\figuras\\sumativa-3\\bootstrap-coeficientes.png": "95e1ee64a7bbbb768757d4773a22f880cb3d609122803346e1fc186d64140df2",
+    "docs\\figuras\\sumativa-3\\impacto-imputacion-modelo.png": "68bed0628cca56b571a885d987097f8be2c114936cc412c47fe87941c7e9456e",
+    "docs\\evidencias\\sumativa-3\\resultados-imputacion-s3.json": "5a86f31db945249318f79955e1cdc187707995b5061aad48b0f8ffc41f4272ba",
+    "docs\\evidencias\\sumativa-3\\ejecucion-imputacion-s3.json": "ee6d92f2507e47edf72ad0d377f9aa073c041d2dd8afbc46efd67e4620d47aca",
+    "docs\\evidencias\\sumativa-3\\resultados-validados-s3.json": "f6b15c4d2374cb7436f4f636ca03a1b9c3ca84b9eeac78b6e526af71a1f94acb"
+  }
+}

@@ -1,0 +1,9 @@
+variable_imputada,predictor,vif
+ProductRelated_Duration,ProductRelated,1.2385843045916023
+ProductRelated_Duration,Administrative_Duration,1.1541228130569952
+ProductRelated_Duration,Informational_Duration,1.1430935091715515
+ProductRelated_Duration,ExitRates,1.1164370174832456
+BounceRates,ExitRates,1.1507086775796085
+BounceRates,Administrative,1.381461547801982
+BounceRates,ProductRelated,1.3677011344511205
+BounceRates,Informational,1.2440664450551584

@@ -1,0 +1,5 @@
+variable,subconjunto,n_imputados,predicciones_menores_0,predicciones_mayores_1
+ProductRelated_Duration,entrenamiento,854,5,0
+ProductRelated_Duration,prueba,379,1,0
+BounceRates,entrenamiento,874,305,0
+BounceRates,prueba,359,110,0

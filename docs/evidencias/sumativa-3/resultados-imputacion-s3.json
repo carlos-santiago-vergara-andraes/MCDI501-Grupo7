@@ -1,0 +1,235 @@
+{
+  "etapa": "S3: tratamiento de datos faltantes",
+  "semilla_particion": 42,
+  "estrategia_elegida_con_entrenamiento": "regresion",
+  "criterio": "Regresión si reduce RMSE frente a mediana en ambas variables ocultas de entrenamiento",
+  "medianas_entrenamiento": {
+    "ProductRelated_Duration": 595.0095238,
+    "BounceRates": 0.002941176
+  },
+  "predictores_imputacion": {
+    "ProductRelated_Duration": [
+      "ProductRelated",
+      "Administrative_Duration",
+      "Informational_Duration",
+      "ExitRates"
+    ],
+    "BounceRates": [
+      "ExitRates",
+      "Administrative",
+      "ProductRelated",
+      "Informational"
+    ]
+  },
+  "n_entrada": 12330,
+  "n_por_estrategia": {
+    "eliminacion": 9974,
+    "mediana": 12330,
+    "regresion": 12330
+  },
+  "errores": [
+    {
+      "subconjunto": "entrenamiento",
+      "variable": "ProductRelated_Duration",
+      "estrategia": "eliminacion",
+      "n_ocultos": 854,
+      "n_evaluados": 0,
+      "cobertura": 0.0,
+      "mae": null,
+      "rmse": null,
+      "r2_ocultos": null
+    },
+    {
+      "subconjunto": "entrenamiento",
+      "variable": "ProductRelated_Duration",
+      "estrategia": "mediana",
+      "n_ocultos": 854,
+      "n_evaluados": 854,
+      "cobertura": 1.0,
+      "mae": 957.7839535450352,
+      "rmse": 1829.7566678989065,
+      "r2_ocultos": -0.112086282800184
+    },
+    {
+      "subconjunto": "entrenamiento",
+      "variable": "ProductRelated_Duration",
+      "estrategia": "regresion",
+      "n_ocultos": 854,
+      "n_evaluados": 854,
+      "cobertura": 1.0,
+      "mae": 472.83501844770365,
+      "rmse": 859.5373016144198,
+      "r2_ocultos": 0.754596210781104
+    },
+    {
+      "subconjunto": "entrenamiento",
+      "variable": "BounceRates",
+      "estrategia": "eliminacion",
+      "n_ocultos": 874,
+      "n_evaluados": 0,
+      "cobertura": 0.0,
+      "mae": null,
+      "rmse": null,
+      "r2_ocultos": null
+    },
+    {
+      "subconjunto": "entrenamiento",
+      "variable": "BounceRates",
+      "estrategia": "mediana",
+      "n_ocultos": 874,
+      "n_evaluados": 874,
+      "cobertura": 1.0,
+      "mae": 0.022558400168192,
+      "rmse": 0.05336684369848,
+      "r2_ocultos": -0.158430046572689
+    },
+    {
+      "subconjunto": "entrenamiento",
+      "variable": "BounceRates",
+      "estrategia": "regresion",
+      "n_ocultos": 874,
+      "n_evaluados": 874,
+      "cobertura": 1.0,
+      "mae": 0.010725077722781,
+      "rmse": 0.01923814624982,
+      "r2_ocultos": 0.849459545948683
+    },
+    {
+      "subconjunto": "prueba",
+      "variable": "ProductRelated_Duration",
+      "estrategia": "eliminacion",
+      "n_ocultos": 379,
+      "n_evaluados": 0,
+      "cobertura": 0.0,
+      "mae": null,
+      "rmse": null,
+      "r2_ocultos": null
+    },
+    {
+      "subconjunto": "prueba",
+      "variable": "ProductRelated_Duration",
+      "estrategia": "mediana",
+      "n_ocultos": 379,
+      "n_evaluados": 379,
+      "cobertura": 1.0,
+      "mae": 1074.6450138596306,
+      "rmse": 2092.4036238844637,
+      "r2_ocultos": -0.124215786662798
+    },
+    {
+      "subconjunto": "prueba",
+      "variable": "ProductRelated_Duration",
+      "estrategia": "regresion",
+      "n_ocultos": 379,
+      "n_evaluados": 379,
+      "cobertura": 1.0,
+      "mae": 503.4865651800949,
+      "rmse": 835.2139839227209,
+      "r2_ocultos": 0.820875798818136
+    },
+    {
+      "subconjunto": "prueba",
+      "variable": "BounceRates",
+      "estrategia": "eliminacion",
+      "n_ocultos": 359,
+      "n_evaluados": 0,
+      "cobertura": 0.0,
+      "mae": null,
+      "rmse": null,
+      "r2_ocultos": null
+    },
+    {
+      "subconjunto": "prueba",
+      "variable": "BounceRates",
+      "estrategia": "mediana",
+      "n_ocultos": 359,
+      "n_evaluados": 359,
+      "cobertura": 1.0,
+      "mae": 0.020418383325905,
+      "rmse": 0.049479780988612,
+      "r2_ocultos": -0.144917025154663
+    },
+    {
+      "subconjunto": "prueba",
+      "variable": "BounceRates",
+      "estrategia": "regresion",
+      "n_ocultos": 359,
+      "n_evaluados": 359,
+      "cobertura": 1.0,
+      "mae": 0.010708012011469,
+      "rmse": 0.01759060364749,
+      "r2_ocultos": 0.855296191195789
+    },
+    {
+      "subconjunto": "total_ocultos",
+      "variable": "ProductRelated_Duration",
+      "estrategia": "eliminacion",
+      "n_ocultos": 1233,
+      "n_evaluados": 0,
+      "cobertura": 0.0,
+      "mae": null,
+      "rmse": null,
+      "r2_ocultos": null
+    },
+    {
+      "subconjunto": "total_ocultos",
+      "variable": "ProductRelated_Duration",
+      "estrategia": "mediana",
+      "n_ocultos": 1233,
+      "n_evaluados": 1233,
+      "cobertura": 1.0,
+      "mae": 993.7047498623357,
+      "rmse": 1914.3289542927037,
+      "r2_ocultos": -0.115559383517066
+    },
+    {
+      "subconjunto": "total_ocultos",
+      "variable": "ProductRelated_Duration",
+      "estrategia": "regresion",
+      "n_ocultos": 1233,
+      "n_evaluados": 1233,
+      "cobertura": 1.0,
+      "mae": 482.2567023175951,
+      "rmse": 852.1347001162558,
+      "r2_ocultos": 0.778957360000457
+    },
+    {
+      "subconjunto": "total_ocultos",
+      "variable": "BounceRates",
+      "estrategia": "eliminacion",
+      "n_ocultos": 1233,
+      "n_evaluados": 0,
+      "cobertura": 0.0,
+      "mae": null,
+      "rmse": null,
+      "r2_ocultos": null
+    },
+    {
+      "subconjunto": "total_ocultos",
+      "variable": "BounceRates",
+      "estrategia": "mediana",
+      "n_ocultos": 1233,
+      "n_evaluados": 1233,
+      "cobertura": 1.0,
+      "mae": 0.021935313350365,
+      "rmse": 0.052264927928167,
+      "r2_ocultos": -0.154415113895185
+    },
+    {
+      "subconjunto": "total_ocultos",
+      "variable": "BounceRates",
+      "estrategia": "regresion",
+      "n_ocultos": 1233,
+      "n_evaluados": 1233,
+      "cobertura": 1.0,
+      "mae": 0.010720108874151,
+      "rmse": 0.01877337446159,
+      "r2_ocultos": 0.851054983108788
+    }
+  ],
+  "limitaciones": [
+    "Imputación determinista: no propaga la incertidumbre de los faltantes",
+    "Revisar residuos y heterocedasticidad antes de interpretar inferencialmente OLS",
+    "Comparación futura del modelo final con las tres estrategias sobre filas de prueba comunes"
+  ]
+}
